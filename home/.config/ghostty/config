@@ -2,7 +2,7 @@
 # Migrated from WezTerm configuration
 
 # Font configuration
-font-family = "FiraCode Nerd Font Mono"
+font-family = "IosevkaTerm Nerd Font Mono"
 font-size = 19
 
 # Color scheme - using molokai theme
@@ -15,7 +15,7 @@ background-blur = 10
 
 # Window decorations - minimal decorations (equivalent to WezTerm's RESIZE)
 window-decoration = false
-window-title-font-family = "FiraCode Nerd Font Mono"
+window-title-font-family = "IosevkaTerm Nerd Font Mono"
 
 # Disable tabs (equivalent to enable_tab_bar = false in WezTerm)
 # Note: Ghostty handles tabs differently - this may need adjustment

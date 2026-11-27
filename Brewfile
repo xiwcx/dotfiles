@@ -57,7 +57,7 @@ brew "haskell-language-server"
 # ---- Casks ----
 
 # https://www.nerdfonts.com/
-cask "font-fira-code-nerd-font"
+cask "font-iosevka-term-nerd-font"
 
 # https://obsidian.md/
 cask "obsidian"
